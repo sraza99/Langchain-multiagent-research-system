@@ -16,3 +16,5 @@ from src.tools.tools import web_search, scrape_url #this will import this websea
 #r = web_search.invoke("what is the latest research on using ai for climate change mitigation")
 #print(r) 
 
+#another way to commit changes is to go to source control in vs code, enter your message, click on the commit
+#then sync changes to github
