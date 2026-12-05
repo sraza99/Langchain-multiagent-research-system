@@ -18,3 +18,13 @@ from src.tools.tools import web_search, scrape_url #this will import this websea
 
 #another way to commit changes is to go to source control in vs code, enter your message, click on the commit
 #then sync changes to github
+
+#we tested our tools work. next step is to create agents. go to file agents.py under agents folder
+
+#after creating pipeline we can test it here
+
+from src.pipelines.pipeline import run_research_pipeline
+
+
+topic = "The impact of AI on the job market in 2026"
+run_research_pipeline(topic)
