@@ -120,7 +120,19 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 '''Notes: create another folder src. in this create constructor file __init__.py. create another folder in src called tools. create another folder agents and another one called pipelines. under src create your endpoint file app.py
+under agents create constructor file __init__.py and agents.py. this is called modular coding where we create modules. the files created under tools and pipelines as well as agents is shown below if you scroll to project structure
+also under src we create main.py - we write code here to test it before transferring it to
+app.py
+
+To commit these changes to github do following:
+in terminal enter: git add .
+now enter: git commit -m "agent setup and folder structure created"
+enter: git push origin main
+if you now go to github you will see all files and changes made - this is one of the
+ways of pushing changes into git
 ...
+
+
 
 ### 4. Configure Environment Variables
 
@@ -136,6 +148,8 @@ Get your keys from:
 - [Tavily API](https://tavily.com)
 
 ---
+'''Notes: go to tools.py and press ctrl shift p to select your lanagent environment
+In tools.py the first tool we create is the search tool using tavily. go to this file to see code'''
 
 
 ## 💡 Usage
